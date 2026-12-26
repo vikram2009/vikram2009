@@ -1,14 +1,5 @@
-## Hey I'am Vikram Srinivas 
-13, building
- aka  _Toxic_Coder
-
-- 🔨 Building the future
-- 🧑‍💻 Full Stack Developer
-- 🦀 Rustacean
-- 🔗 https://vikramsrinivas.me
-
-![banner](https://pbs.twimg.com/profile_banners/1558230077409636352/1664958694/1500x500)
-
+## I'm Vikram Srinivas 
+I am interested in exploring and building projects with rust 
 
 <!---
 vikram2009/vikram2009 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile. vikramsrinivas.me
